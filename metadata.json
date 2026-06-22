@@ -1,0 +1,6 @@
+{
+  "name": "Examora Showcase",
+  "description": "An interactive showcase and product tour of Examora, a high-security online examination platform featuring locked focus modes, randomized tests, and teacher analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
